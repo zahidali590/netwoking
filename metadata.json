@@ -1,0 +1,5 @@
+{
+  "name": "NetViz Academy",
+  "description": "An interactive, animated learning platform that visualizes how computer networking works, from the OSI model to packet routing, featuring a Gemini-powered AI networking tutor.",
+  "requestFramePermissions": []
+}
